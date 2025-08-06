@@ -1,0 +1,3 @@
+# Requirements for Lab16_wrosecohen1.py
+# Used to access the Hacker News API using requests
+requests==2.32.4
